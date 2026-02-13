@@ -1,0 +1,4 @@
+#!/bin/bash
+
+sed -i "s/\(\"warning_threshold\": \)[0-9]*/\1$new_warning/" Helpers/config.json
+sed -i "s/\(\"failure_threshold\": \)[0-9]*/\1$new_failure/" Helpers/config.json
